@@ -1,0 +1,27 @@
+Refer research paper: Kumar, M. S., & Sahu, P. P. (2013). Employment Growth, Education 
+and Skills in India: Emerging Perspectives. Indian Journal of Labour Economics, 56(1), 95-122. 
+
+1. Select any data table and a variable from the selected data table.  Compute central 
+tendencies: arithmetic mean, geometric mean, median and standard deviation for the 
+selected variable.  (4 hours) 
+
+2. Refer table 9 for data of states for the year 1983 of primary sector for the persons who 
+are educated up to middle level. Plot a box plot. Do same exercise for the year 1993-94 
+and comment on the shape of both box plots (4 hours)
+
+3. Refer total population of various years in table 2: Plot an Ogive and Pie-chart. (4 hours) 
+
+4. Refer table 4: is there any significant impact of gender on the education level? Test it 
+on 95% confidence using Chi-square test. (4 hours) 
+
+5. Refer table 5: From year 1983 to 2009-10, check the impact of time on non-literacy at 
+5% level of significance using Mann-Whitney U test (4 hours) 
+
+6. Refer table 5: From year 1983 to 2009-10, check the impact of time on non-literacy at 
+5% level of significance using Kruskal-Wallis test (4 hours) 
+
+7. Refer the data of 1994 and 2000 of table 2. Using Spearman's rank correlation, check 
+whether data of 1994 and 2000 is strongly correlated? (2 hours)
+
+8. Select a table and variables of your choice. Test the impact of treatment factor at 5% 
+level of significance using one-way analysis of variance (4 hours) 
